@@ -1,0 +1,251 @@
+[
+  {
+    "id": "phy-shock-absorber",
+    "subject": "Vật lý",
+    "title": "Giảm xóc xe máy và gờ giảm tốc",
+    "summary": "Khảo sát dao động tắt dần của hệ thống giảm xóc xe máy khi đi qua gờ giảm tốc với các thông số độ cứng lò xo, khối lượng và hệ số cản.",
+    "content": "Hệ thống giảm xóc trên xe máy hoạt động dựa trên mô hình dao động tắt dần gồm lò xo có độ cứng $k$ và ống giảm chấn thủy lực có hệ số cản nhớt $c$. Khi xe đi qua gờ giảm tốc, bánh xe và khung xe nhận một xung lực thẳng đứng, làm lò xo bị nén rồi dao động quanh vị trí cân bằng.\n\nTần số góc riêng không cản của hệ được xác định bởi $\\omega_0 = \\sqrt{\\frac{k}{m}}$ (với $m$ là khối lượng chịu tải trên mỗi giảm xóc) và hệ số tắt dần $\\gamma = \\frac{c}{2m}$. Tỉ số tắt dần $\\zeta = \\frac{\\gamma}{\\omega_0} = \\frac{c}{2\\sqrt{km}}$ quyết định chế độ hoạt động của xe: nếu $\\zeta < 1$ xe dao động tắt dần (bồng bềnh), nếu $\\zeta = 1$ hệ tắt dần tới hạn (êm ái và nhanh ổn định nhất), còn nếu $\\zeta > 1$ hệ tắt dần quá mức (cứng, chậm hồi phục).\n\nMột nhóm kỹ sư thử nghiệm bộ giảm xóc sau của một mẫu xe tay ga có khối lượng chịu tải tổng cộng $m = 100\\text{ kg}$ (chưa tính tải người). Kết quả đo độ biên độ cực đại ở các chu kì liên tiếp khi không có người ngồi và khi chở 1 người nặng $60\\text{ kg}$ được ghi nhận trong bảng sau:\n\n| Mẫu thử | Tổng khối lượng $m$ (kg) | Độ cứng lò xo $k$ (N/m) | Hệ số cản $c$ (N·s/m) | Biên độ ban đầu $A_0$ (cm) | Biên độ sau 1 chu kì $A_1$ (cm) |\n| --- | --- | --- | --- | --- | --- |\n| 1 (Không tải) | 100 | 10000 | 600 | 5,0 | 0,76 |\n| 2 (1 người) | 160 | 10000 | 600 | 5,0 | 1,41 |\n| 3 (1 người + đồ) | 200 | 10000 | 600 | 5,0 | 1,78 |\n| 4 (Thể thao) | 160 | 14400 | 1500 | 4,0 | 0,34 |\n\nTrong thực tế, gờ giảm tốc trên đường đô thị thường cách nhau khoảng $L = 6\\text{ m}$. Nếu xe chạy ở tốc độ $v$ khiến chu kì đi qua các gờ trùng với chu kì dao động riêng của giảm xóc $T_0 = \\frac{2\\pi}{\\omega_0}$, hiện tượng cộng hưởng sẽ xảy ra làm xe rung xóc mạnh nhất.",
+    "keyDataPoints": [
+      "omega_0 = sqrt(k/m)",
+      "zeta = c / (2*sqrt(k*m))",
+      "m=100, k=10000, c=600 -> omega_0=10 rad/s, T_0=0.628 s, zeta=0.3",
+      "m=160, k=14400 -> omega_0=9.49 rad/s, c_crit=2*sqrt(14400*160)=3035.8 N*s/m",
+      "Khoảng cách gờ giảm tốc L=6 m"
+    ]
+  },
+  {
+    "id": "phy-projectile-motion",
+    "subject": "Vật lý",
+    "title": "Chuyển động ném xiên và vòi phun chữa cháy áp lực cao",
+    "summary": "Khảo sát tầm xa, độ cao cực đại và thời gian bay của tia nước phun từ lăng chữa cháy theo góc bắn, đối chiếu mô hình lý tưởng (Lớp 10) với số liệu thực nghiệm có sức cản không khí.",
+    "content": "Trong vật lý lớp 10, khi bỏ qua sức cản không khí và xem gia tốc trọng trường $g = 9,8\\text{ m/s}^2$ không đổi, một vật được ném xiên từ mặt đất với tốc độ ban đầu $v_0$ hợp với phương ngang một góc $\\alpha$ chuyển động theo quỹ đạo parabol. Hai chuyển động thành phần theo phương ngang ($Ox$) và thẳng đứng ($Oy$) được mô tả bởi:\n$$x(t) = v_0 \\cos\\alpha \\cdot t, \\qquad y(t) = v_0 \\sin\\alpha \\cdot t - \\frac{1}{2} g t^2$$\nTừ đó, thời gian bay ($t_{\\text{bay}}$), độ cao cực đại ($H_{\\max}$) và tầm bay xa ($R$) trên mặt phẳng ngang lần lượt là:\n$$t_{\\text{bay}} = \\frac{2 v_0 \\sin\\alpha}{g}, \\qquad H_{\\max} = \\frac{v_0^2 \\sin^2\\alpha}{2g}, \\qquad R = \\frac{v_0^2 \\sin 2\\alpha}{g}$$\n\nMột đội cảnh sát phòng cháy chữa cháy thử nghiệm vòi phun cố định đặt sát mặt đất với tốc độ nước ra khỏi miệng lăng ổn định $v_0 = 20\\text{ m/s}$. Bảng dưới đây so sánh kết quả tính toán lý thuyết (bỏ qua lực cản không khí) và tầm xa thực đo ngoài trời trong điều kiện lặng gió:\n\n| Góc phun $\\alpha$ | Thời gian bay lý thuyết $t_{\\text{bay}}$ (s) | Độ cao cực đại lý thuyết $H_{\\max}$ (m) | Tầm xa lý thuyết $R_{\\text{lt}}$ (m) | Tầm xa thực đo $R_{\\text{thực}}$ (m) |\n| --- | --- | --- | --- | --- |\n| $15^\\circ$ | 1,06 | 1,37 | 20,41 | 18,9 |\n| $30^\\circ$ | 2,04 | 5,10 | 35,35 | 31,4 |\n| $45^\\circ$ | 2,89 | 10,20 | 40,82 | 34,8 |\n| $60^\\circ$ | 3,53 | 15,31 | 35,35 | 29,1 |\n| $75^\\circ$ | 3,94 | 19,04 | 20,41 | 16,2 |\n\nTrong thực tế, lực cản không khí tỉ lệ thuận gần đúng với bình phương tốc độ ($F_c \\propto v^2$) và luôn ngược chiều chuyển động, khiến tầm xa thực đo luôn nhỏ hơn lý thuyết và góc phun đạt tầm xa lớn nhất hơi thấp hơn $45^\\circ$ (thường rơi vào khoảng $38^\\circ - 42^\\circ$).",
+    "keyDataPoints": [
+      "v0 = 20 m/s, g = 9.8 m/s^2",
+      "R_lt = v0^2 * sin(2*alpha) / g; cực đại lý thuyết tại alpha = 45 độ (40.82 m)",
+      "Hai góc phụ nhau (15 và 75, 30 và 60) có cùng tầm xa lý thuyết nhưng khác thời gian bay và tầm xa thực đo",
+      "Ở 45 độ: độ hụt tầm xa do cản khí là 40.82 - 34.8 = 6.02 m (14.7%)",
+      "Góc lớn (60, 75 độ) có thời gian bay lâu hơn nên mất mát tầm xa theo tỉ lệ lớn hơn góc nhỏ"
+    ]
+  },
+  {
+    "id": "phy-regenerative-braking",
+    "subject": "Vật lý",
+    "title": "Hệ thống phanh tái sinh năng lượng trên ô tô điện",
+    "summary": "Vận dụng định lý động năng, công cơ học và định luật bảo toàn động lượng (Lớp 10) để phân tích hiệu suất thu hồi điện năng của ô tô điện khi giảm tốc.",
+    "content": "Trên ô tô sử dụng động cơ đốt trong, khi đạp phanh để giảm tốc, toàn bộ động năng $W_đ = \\frac{1}{2} m v^2$ của xe chuyển hóa thành nhiệt năng tại má phanh và bị hao phí hoàn toàn. Ngược lại, **hệ thống phanh tái sinh** (regenerative braking) trên ô tô điện đảo chiều làm việc của động cơ điện thành máy phát điện, biến một phần động năng và xung lượng phanh thành điện năng nạp ngược lại bộ pin cao áp.\n\nTheo định lý động năng và định luật II Newton dạng xung lượng (Lớp 10), khi xe khối lượng $m$ giảm tốc từ vận tốc $v$ đến dừng hẳn trên quãng đường $s$ trong thời gian $\\Delta t$:\n$$W_đ = \\frac{1}{2} m v^2 = F_h \\cdot s, \\qquad \\Delta p = m v = F_h \\cdot \\Delta t$$\nTrong đó $F_h$ là độ lớn lực hãm trung bình (tổng hợp lực hãm tái sinh và lực ma sát phanh cơ khí). Hiệu suất thu hồi năng lượng được định nghĩa là $\\eta = \\frac{E_{\\text{thu}}}{W_đ} \\times 100\\%$, với $1\\text{ Wh} = 3600\\text{ J}$.\n\nBảng số liệu thử nghiệm trên một mẫu ô tô điện đô thị có tổng khối lượng $m = 1500\\text{ kg}$ khi phanh dừng hẳn trên đường phẳng từ 4 mức tốc độ ban đầu khác nhau:\n\n| Lần thử | Tốc độ $v$ (km/h) | Tốc độ $v$ (m/s) | Động năng ban đầu $W_đ$ (kJ) | Động lượng $p$ (kg·m/s) | Điện năng thu hồi $E_{\\text{thu}}$ (kJ) | Hiệu suất $\\eta$ (%) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 1 | 36 | 10 | 75,00 | 15000 | 45,00 | 60 |\n| 2 | 54 | 15 | 168,75 | 22500 | 108,00 | 64 |\n| 3 | 72 | 20 | 300,00 | 30000 | 186,00 | 62 |\n| 4 | 108 | 30 | 675,00 | 45000 | 371,25 | 55 |\n\nỞ tốc độ rất cao ($108\\text{ km/h}$), do dòng sạc cực đại của pin bị giới hạn để bảo vệ cell pin, phanh đĩa cơ khí phải tham gia nhiều hơn nên hiệu suất thu hồi giảm xuống còn $55\\%$.",
+    "keyDataPoints": [
+      "m = 1500 kg, W_d = 0.5 * m * v^2, p = m * v",
+      "v = 72 km/h = 20 m/s -> W_d = 300 kJ, p = 30000 kg*m/s, E_thu = 186 kJ (51.67 Wh)",
+      "v = 108 km/h = 30 m/s -> W_d = 675 kJ (gấp 9 lần so với 36 km/h)",
+      "Lần thử 2 (54 km/h) đạt hiệu suất thu hồi cao nhất (64%)",
+      "Phần năng lượng hao phí thành nhiệt ở lần thử 4 là 675 - 371.25 = 303.75 kJ"
+    ]
+  },
+  {
+    "id": "phy-cupping-therapy",
+    "subject": "Vật lý",
+    "title": "Giác hơi và phương trình trạng thái khí lý tưởng",
+    "summary": "Ứng dụng phương trình trạng thái khí lý tưởng để phân tích áp suất âm, lực hút lên bề mặt da và sự biến đổi thể tích trong cốc giác hơi khô.",
+    "content": "Phương trình trạng thái của một lượng khí lý tưởng nhất định mô tả mối quan hệ giữa áp suất ($p$), thể tích ($V$) và nhiệt độ tuyệt đối ($T$):\n$$\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$$\nTrong đó $p$ tính bằng $\\text{Pa}$, $V$ tính bằng $\\text{m}^3$, và $T = t(^\\circ\\text{C}) + 273$ tính bằng $\\text{K}$.\n\nLiệu pháp **giác hơi khô** là một ứng dụng thực tế của quá trình biến đổi trạng thái khí. Người thực hiện dùng ngọn lửa làm nóng không khí bên trong cốc thủy tinh rồi nhanh chóng úp kín miệng cốc lên da người bệnh. Khi không khí bên trong cốc nguội dần về bằng nhiệt độ môi trường, áp suất trong cốc giảm thấp hơn áp suất khí quyển (tạo **áp suất âm** tương đối), kéo phần da và mô mềm lồi lên vào bên trong cốc, giúp giãn mạch cục bộ và tăng lưu thông máu.\n\nTrong một lần trị liệu chuẩn, các thông số được đo như sau:\n- Dung tích ban đầu của cốc giác: $V_1 = 200\\text{ cm}^3$, diện tích miệng cốc tròn $S = 30\\text{ cm}^2$.\n- Nhiệt độ không khí trong cốc ngay khi vừa úp lên da: $t_1 = 340^\\circ\\text{C}$ ($T_1 = 613\\text{ K}$), áp suất ban đầu bằng áp suất khí quyển $p_1 = p_0 = 1,0 \\times 10^5\\text{ Pa}$.\n- Nhiệt độ phòng (môi trường): $t_2 = 27^\\circ\\text{C}$ ($T_2 = 300\\text{ K}$).\n\nXem lượng không khí bị nhốt trong cốc là không đổi và bỏ qua sự thoát khí ở mép cốc.",
+    "keyDataPoints": [
+      "T1 = 613 K, T2 = 300 K, p0 = 10^5 Pa, S = 30 cm^2 = 3*10^-3 m^2",
+      "Trường hợp đẳng tích (bỏ qua da phồng): p2 = 10^5 * 300/613 = 4.894*10^4 Pa",
+      "Trường hợp da phồng làm V2 = 0.9 V1: p2' = p0 * (T2/T1) * (V1/V2) = 5.438*10^4 Pa",
+      "Chênh lệch áp suất delta_p = p0 - p2",
+      "Lực ép khí quyển lên vùng da trong cốc F = delta_p * S"
+    ]
+  },
+  {
+    "id": "phy-earth-magnetic-field",
+    "subject": "Vật lý",
+    "title": "Từ trường Trái Đất, lực Lorentz và suất điện động cảm ứng",
+    "summary": "Vai trò bảo vệ khí quyển của từ quyển Trái Đất trước gió Mặt Trời, hiện tượng cực quang và bài toán suất điện động cảm ứng trên hai đầu cánh máy bay.",
+    "content": "Trái Đất được bao quanh bởi một từ trường tự nhiên hướng từ cực nam địa lý về phía cực bắc địa lý (cực bắc từ nằm gần cực nam địa lý). Từ trường này tạo nên vùng **từ quyển** đóng vai trò như tấm lá chắn vô hình, làm chệch hướng các hạt mang điện năng lượng cao trong **gió Mặt Trời**. Khi đi vào từ trường với vận tốc không song song với đường sức từ, hạt mang điện chịu tác dụng của **lực Lorentz**:\n$$F_L = |q| v B \\sin\\alpha$$\nDo lực Lorentz luôn vuông góc với vector vận tốc $\\vec{v}$, nó không sinh công làm thay đổi tốc độ hạt mà uốn cong quỹ đạo thành đường xoắn ốc dẫn hạt về hai vùng cực. Tại đây, các hạt va chạm với phân tử khí quyển ($\\text{N}_2, \\text{O}_2$) gây phát sáng rực rỡ tạo nên **cực quang**.\n\nNgoài ra, các vật dẫn chuyển động cắt đường sức từ trường Trái Đất cũng xuất hiện suất điện động cảm ứng. Đối với một máy bay có sải cánh dài $L$ (m) bay ngang với tốc độ $v$ (m/s) qua khu vực có thành phần thẳng đứng của từ trường Trái Đất là $B = 5,0 \\times 10^{-5}\\text{ T}$, suất điện động cảm ứng xuất hiện giữa hai đầu cánh được tính theo công thức:\n$$E = B \\cdot v \\cdot L$$\n\nMột kỹ sư hàng không tổng hợp số liệu bay của 3 loại máy bay khi bay ổn định qua vùng vĩ độ cao (coi $B = 5,0 \\times 10^{-5}\\text{ T}$ thẳng đứng):\n\n| Mẫu máy bay | Sải cánh $L$ (m) | Tốc độ $v$ (km/h) | Suất điện động $E$ (V) |\n| --- | --- | --- | --- |\n| Máy bay trinh sát nhỏ | 30 | 360 | 0,15 |\n| Máy bay chở khách tầm trung | 50 | 720 | 0,50 |\n| Máy bay vận tải hạng nặng | 75 | 900 | 0,94 |",
+    "keyDataPoints": [
+      "B = 5*10^-5 T",
+      "E = B * v * L (v tính bằng m/s, 1 m/s = 3.6 km/h)",
+      "360 km/h = 100 m/s -> E = 5e-5 * 100 * 30 = 0.15 V",
+      "720 km/h = 200 m/s -> E = 5e-5 * 200 * 50 = 0.50 V",
+      "900 km/h = 250 m/s -> E = 5e-5 * 250 * 75 = 0.9375 V ≈ 0.94 V"
+    ]
+  },
+  {
+    "id": "phy-radioactive-carbon-dating",
+    "subject": "Vật lý",
+    "title": "Định tuổi khảo cổ bằng đồng vị phóng xạ Carbon-14",
+    "summary": "Ứng dụng định luật phóng xạ hạt nhân (Lớp 12), chu kì bán rã và độ phóng xạ riêng để xác định niên đại các mẫu cổ vật hữu cơ và phân biệt với đồng vị y học Iodine-131.",
+    "content": "Trong khí quyển Trái Đất, bức xạ vũ trụ liên tục tạo ra một tỉ lệ cân bằng nhỏ đồng vị phóng xạ beta trừ $^{14}_{6}\\text{C}$ bên cạnh đồng vị bền $^{12}_{6}\\text{C}$. Sinh vật sống liên tục trao đổi $\\text{CO}_2$ và thức ăn nên duy trì độ phóng xạ riêng của $^{14}\\text{C}$ gần như không đổi ở mức $H_0 = 15,3\\text{ phân rã/(phút}\\cdot\\text{g C)}$. Khi sinh vật chết đi, sự trao đổi carbon ngừng lại và số hạt nhân $^{14}\\text{C}$ giảm dần theo định luật phóng xạ:\n$$N(t) = N_0 \\cdot 2^{-t/T}, \\qquad H(t) = H_0 \\cdot 2^{-t/T} = \\lambda N(t)$$\nVới chu kì bán rã của $^{14}\\text{C}$ là $T = 5730\\text{ năm}$ và hằng số phóng xạ $\\lambda = \\frac{\\ln 2}{T}$.\n\nPhương trình phân rã $\\beta^-$ của $^{14}\\text{C}$ là:\n$$^{14}_{6}\\text{C} \\rightarrow {}^{14}_{7}\\text{N} + {}^{0}_{-1}\\text{e} + \\bar{\\nu}_e$$\n\nMột viện khảo cổ học đo độ phóng xạ riêng $H$ trên 4 mẫu gỗ cổ thu được từ các tầng đất khác nhau (cùng khối lượng carbon tinh khiết là $1\\text{ g}$):\n\n| Mẫu vật | Mô tả | Tỉ lệ $^{14}\\text{C}$ còn lại $H/H_0$ (%) | Độ phóng xạ đo được $H$ (phân rã/(phút·g C)) | Niên đại ước tính $t$ (năm) |\n| --- | --- | --- | --- | --- |\n| Mẫu chuẩn | Gỗ tươi vừa chặt | 100,00 | 15,30 | 0 |\n| Mẫu A | Mảnh thuyền gỗ sông Hồng | 50,00 | 7,65 | 5730 |\n| Mẫu B | Cọc gỗ nhà sàn cổ | 25,00 | 3,83 | 11460 |\n| Mẫu C | Than củi hang động | 12,50 | 1,91 | 17190 |\n| Mẫu D | Hóa thạch thực vật | 6,25 | 0,96 | 22920 |\n\nTrong thực tế, phương pháp $^{14}\\text{C}$ chỉ hiệu quả với mẫu có tuổi dưới khoảng $50\\,000\\text{ năm}$ (tức xấp xỉ $8,7$ chu kì bán rã), vì sau mốc đó lượng $^{14}\\text{C}$ còn lại quá nhỏ, dễ bị nhiễu bởi phóng xạ nền. Ngược lại, trong y học chẩn đoán tuyến giáp, người ta dùng đồng vị $^{131}_{53}\\text{I}$ có chu kì bán rã rất ngắn ($T = 8\\text{ ngày}$) để giảm liều chiếu xạ lâu dài cho bệnh nhân.",
+    "keyDataPoints": [
+      "T(C-14) = 5730 năm, H0 = 15.3 phân rã/(phút*g C)",
+      "Sau k chu kì bán rã: N/N0 = H/H0 = 1/(2^k)",
+      "Mẫu C (12.5% = 1/8) tương ứng 3 chu kì bán rã = 17190 năm",
+      "Thời gian t = T * log2(H0/H)",
+      "I-131 có T = 8 ngày: sau 24 ngày (3T) còn 12.5% hoạt độ ban đầu"
+    ]
+  },
+  {
+    "id": "chem-reaction-rate-catalyst",
+    "subject": "Hóa học",
+    "title": "Động học phân hủy H2O2: vai trò xúc tác iodide và nhiệt độ",
+    "summary": "Thí nghiệm đo tốc độ đầu phản ứng phân hủy hydrogen peroxide (Lớp 10) khi thay đổi nồng độ, nhiệt độ (quy tắc Van't Hoff) và các chất xúc tác khác nhau (KI, MnO2, enzyme catalase).",
+    "content": "Phản ứng phân hủy hydrogen peroxide ($\\text{H}_2\\text{O}_2$) là phản ứng tỏa nhiệt mạnh ($\\Delta_r H_{298}^\\circ = -196\\text{ kJ}$), tuy nhiên ở nhiệt độ phòng nếu không có chất xúc tác thì xảy ra rất chậm do năng lượng hoạt hóa $E_a$ lớn:\n$$2\\text{H}_2\\text{O}_2(aq) \\rightarrow 2\\text{H}_2\\text{O}(l) + \\text{O}_2(g)\\uparrow$$\n\nTrong hóa học lớp 10, ảnh hưởng của nhiệt độ đến tốc độ phản ứng thường được ước lượng gần đúng bằng **quy tắc Van't Hoff**: $\\frac{v_2}{v_1} = \\gamma^{(T_2 - T_1)/10}$, trong đó $\\gamma$ là hệ số nhiệt độ (thường nằm trong khoảng $2 - 4$). Chất xúc tác (như ion halogen $\\text{I}^-$ từ dung dịch $\\text{KI}$, chất rắn $\\text{MnO}_2$ hoặc enzyme *catalase* sinh học) làm giảm năng lượng hoạt hóa $E_a$, mở ra con đường phản ứng mới nhanh hơn mà không bị tiêu hao sau phản ứng và không làm thay đổi $\\Delta_r H_{298}^\\circ$.\n\nNhóm nghiên cứu tiến hành 6 thí nghiệm sử dụng cùng thể tích $100\\text{ mL}$ dung dịch $\\text{H}_2\\text{O}_2$ và đo tốc độ thoát khí $\\text{O}_2$ ban đầu ($v_0$):\n\n| Thí nghiệm | $[\\text{H}_2\\text{O}_2]$ (mol/L) | Chất xúc tác | Nhiệt độ ($^\\circ\\text{C}$) | Năng lượng hoạt hóa $E_a$ (kJ/mol) | Tốc độ đầu $v_0$ (mL $\\text{O}_2$/s) |\n| --- | --- | --- | --- | --- | --- |\n| TN1 | 0,50 | Không có | 25 | 75 | 0,05 |\n| TN2 | 0,50 | $\\text{KI}\\ 0,05\\text{ M}$ | 25 | 56 | 1,20 |\n| TN3 | 1,00 | $\\text{KI}\\ 0,05\\text{ M}$ | 25 | 56 | 2,40 |\n| TN4 | 0,50 | $\\text{KI}\\ 0,05\\text{ M}$ | 35 | 56 | 2,52 |\n| TN5 | 0,50 | $\\text{MnO}_2$ rắn $0,5\\text{ g}$ | 25 | 58 | 0,95 |\n| TN6 | 0,50 | Catalase sinh học | 25 | 23 | 48,00 |\n\nCơ chế xúc tác của ion iodide ($\\text{I}^-$) thuộc nhóm halogen diễn ra qua hai bước trung gian: (1) $\\text{H}_2\\text{O}_2 + \\text{I}^- \\rightarrow \\text{H}_2\\text{O} + \\text{IO}^-$ (bước chậm, quyết định tốc độ) và (2) $\\text{H}_2\\text{O}_2 + \\text{IO}^- \\rightarrow \\text{H}_2\\text{O} + \\text{O}_2 + \\text{I}^-$ (bước nhanh).",
+    "keyDataPoints": [
+      "So sánh TN2 và TN3: tăng [H2O2] gấp 2 lần thì v0 tăng gấp 2 lần (bậc 1 theo H2O2)",
+      "So sánh TN2 và TN4: tăng nhiệt độ thêm 10 độ C, v0 tăng từ 1.20 lên 2.52 -> gamma = 2.1",
+      "Xúc tác KI tăng tốc độ gấp 24 lần (1.20 / 0.05); catalase tăng gấp 960 lần (48.00 / 0.05)",
+      "Chất xúc tác giảm Ea từ 75 kJ/mol xuống 56 (KI), 58 (MnO2), 23 kJ/mol (catalase) nhưng giữ nguyên delta_H = -196 kJ",
+      "Dự đoán tốc độ ở 45 độ C (TN2 điều kiện): v0 = 1.20 * 2.1^2 = 5.29 mL O2/s"
+    ]
+  },
+  {
+    "id": "chem-durian-aroma",
+    "subject": "Hóa học",
+    "title": "Mùi sầu riêng: ester thơm ngọt trộn với hợp chất lưu huỳnh",
+    "summary": "Phân tích sắc ký khí – khối phổ (GC-MS) các hợp chất hữu cơ dễ bay hơi tạo nên mùi đặc trưng của quả sầu riêng gồm nhóm ester và hợp chất chứa lưu huỳnh (thiol, disulfide).",
+    "content": "Mùi đặc trưng vừa ngọt ngào trái cây vừa nồng gắt của sầu riêng (Durio zibethinus) là kết quả của sự phối trộn phức tạp hơn 40 hợp chất dễ bay hơi. Bằng phương pháp sắc ký khí – khối phổ (GC-MS), các nhà hóa học đã chia các chất tạo mùi chính thành hai nhóm: nhóm **ester** tạo hương thơm ngọt dịu (chiếm tỉ lệ khối lượng lớn) và nhóm **hợp chất hữu cơ chứa lưu huỳnh** tạo mùi hành tỏi nồng đặc trưng (chiếm hàm lượng nhỏ nhưng có ngưỡng ngửi cực thấp).\n\nNgưỡng ngửi (odor threshold) là nồng độ tối thiểu của chất đó trong không khí (tính bằng ppb – phần tỉ theo thể tích) mà mũi người có thể nhận biết. Chỉ số hoạt tính mùi (OAV – Odor Activity Value) được định nghĩa bởi tỉ số giữa nồng độ thực tế của chất trong mẫu khí và ngưỡng ngửi của nó: $\\text{OAV} = \\frac{C}{\\text{Ngưỡng ngửi}}$. Chất có $\\text{OAV} > 1$ đóng góp rõ rệt vào mùi tổng thể.\n\n| Hợp chất | Công thức phân tử | Nhóm chức | Nồng độ trong mẫu khí (ppb) | Ngưỡng ngửi (ppb) | Tính chất mùi |\n| --- | --- | --- | --- | --- | --- |\n| Ethyl 2-methylbutanoate | $\\text{C}_7\\text{H}_{14}\\text{O}_2$ | Ester | 420 | 0,1 | Thơm ngọt kiểu táo chín |\n| Ethyl propanoate | $\\text{C}_5\\text{H}_{10}\\text{O}_2$ | Ester | 250 | 10 | Thơm dịu trái cây |\n| Ethanethiol | $\\text{C}_2\\text{H}_5\\text{SH}$ | Thiol | 18 | 0,01 | Hành, khí gas nồng gắt |\n| Diethyl disulfide | $\\text{C}_4\\text{H}_{10}\\text{S}_2$ | Disulfide | 35 | 0,2 | Hăng, giống tỏi nướng |\n| 1-(ethylsulfanyl)ethane-1-thiol | $\\text{C}_4\\text{H}_{10}\\text{S}_2$ | Thioether–thiol | 6 | 0,001 | Mùi sầu riêng chín đặc trưng |\n\nTrong phòng thí nghiệm, ester ethyl propanoate được tổng hợp từ phản ứng ester hóa giữa propanoic acid ($\\text{C}_2\\text{H}_5\\text{COOH}$) và ethanol ($\\text{C}_2\\text{H}_5\\text{OH}$) có xúc tác $\\text{H}_2\\text{SO}_4$ đặc, đun nóng. Khi bảo quản sầu riêng chín ở nhiệt độ cao, enzyme lyase tiếp tục phân giải các amino acid chứa lưu huỳnh như cysteine và methionine làm nồng độ hợp chất thiol tăng mạnh, khiến mùi trở nên gắt hơn nhanh chóng.",
+    "keyDataPoints": [
+      "OAV = C / Ngưỡng ngửi",
+      "Ethyl 2-methylbutanoate: OAV = 4200",
+      "Ethyl propanoate: OAV = 25",
+      "Ethanethiol: OAV = 1800",
+      "Diethyl disulfide: OAV = 175",
+      "1-(ethylsulfanyl)ethane-1-thiol: OAV = 6000"
+    ]
+  },
+  {
+    "id": "chem-plastic-recycling",
+    "subject": "Hóa học",
+    "title": "Phân loại nhựa tái chế bằng những bể nước",
+    "summary": "Ứng dụng sự khác biệt về khối lượng riêng của các polymer nhiệt dẻo (PP, LDPE, HDPE, PS, PVC, PET) để tách phân loại trong dung dịch nước, cồn và nước muối.",
+    "content": "Trong công nghiệp tái chế rác thải nhựa, việc tách riêng từng loại polymer nhiệt dẻo có độ tinh khiết cao là bước quyết định chất lượng hạt nhựa tái sinh. Phương pháp tuyển nổi theo tỉ trọng (sink-float separation) dựa trên nguyên lí vật lý đơn giản: khi thả mảnh nhựa đã băm nhỏ vào bể chất lỏng có khối lượng riêng $d_\\text{lỏng}$, những loại nhựa có $d < d_\\text{lỏng}$ sẽ **nổi** lên mặt thoáng, còn những loại nhựa có $d > d_\\text{lỏng}$ sẽ **chìm** xuống đáy.\n\nBảng sau liệt kê khối lượng riêng trung bình của 6 loại nhựa phổ biến và một số môi trường lỏng phân loại chuẩn ở $25^\\circ\\text{C}$:\n\n| Ký hiệu nhựa | Tên polymer | Khối lượng riêng $d$ ($\\text{g/cm}^3$) | Ứng dụng phổ biến |\n| --- | --- | --- | --- |\n| PP (số 5) | Polypropylene | 0,90 | Hộp thực phẩm, nắp chai |\n| LDPE (số 4) | Polyethylene tỉ trọng thấp | 0,92 | Túi nilon mềm, màng bọc |\n| HDPE (số 2) | Polyethylene tỉ trọng cao | 0,96 | Can sữa, chai dầu gội |\n| PS (số 6) | Polystyrene | 1,05 | Ly dùng một lần, vỏ hộp cứng |\n| PVC (số 3) | Poly(vinyl chloride) | 1,35 | Ống nước, vỏ bọc dây điện |\n| PET (số 1) | Poly(ethylene terephthalate) | 1,38 | Chai nước suối, chai nước ngọt |\n\nTrong dây chuyền phân loại gồm nhiều bể nối tiếp, người ta thường dùng:\n- **Bể A**: Hỗn hợp ethanol–nước ($d = 0,91\\text{ g/cm}^3$).\n- **Bể B**: Nước tinh khiết ($d = 1,00\\text{ g/cm}^3$).\n- **Bể C**: Dung dịch $\\text{NaCl}$ 15% ($d = 1,11\\text{ g/cm}^3$).\n- **Bể D**: Dung dịch $\\text{CaCl}_2$ đặc ($d = 1,36\\text{ g/cm}^3$).\n\nLưu ý rằng khi nhựa có bọt khí bám vào bề mặt hoặc chứa phụ gia khoáng (như $\\text{CaCO}_3$ với $d = 2,71\\text{ g/cm}^3$), khối lượng riêng hiệu dụng của mảnh nhựa sẽ thay đổi. Ngoài ra, phản ứng đốt cháy PVC tạo ra khí độc $\\text{HCl}$, do đó việc tách sạch PVC ra khỏi PET trước khi nung chảy tái chế là yêu cầu bắt buộc.",
+    "keyDataPoints": [
+      "PP 0.90, LDPE 0.92, HDPE 0.96, PS 1.05, PVC 1.35, PET 1.38 g/cm3",
+      "Bể A (0.91): PP nổi; các nhựa khác chìm",
+      "Bể B (1.00): PP, LDPE, HDPE nổi; PS, PVC, PET chìm",
+      "Bể C (1.11): tách được PS nổi khỏi PVC và PET chìm",
+      "Bể D (1.36): PVC nổi, PET chìm"
+    ]
+  },
+  {
+    "id": "chem-colligative-properties",
+    "subject": "Hóa học",
+    "title": "Ảnh hưởng của chất tan đến nhiệt độ sôi và nhiệt độ đông đặc của nước",
+    "summary": "Thí nghiệm khảo sát độ hạ nhiệt độ đông đặc và độ tăng nhiệt độ sôi của nước khi hòa tan chất điện li (NaCl) và chất không điện li (sucrose).",
+    "content": "Các thí nghiệm sau được thực hiện ở áp suất khí quyển ($1\\text{ atm}$) để khảo sát ảnh hưởng của chất tan đến nhiệt độ đông đặc và nhiệt độ sôi của nước ($\\text{H}_2\\text{O}$). Ở áp suất khí quyển, nước tinh khiết đông đặc ở $0^\\circ\\text{C}$ và sôi ở $100^\\circ\\text{C}$.\n\n**Thí nghiệm 1:** Một sinh viên hòa tan lần lượt các lượng mol khác nhau của sodium chloride ($\\text{NaCl}$) và sucrose ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$) vào $100\\text{ g H}_2\\text{O}$. Khi tan trong nước, $1\\text{ mol NaCl}$ phân li hoàn toàn thành $2\\text{ mol}$ ion theo phương trình:\n$$\\text{NaCl} \\rightarrow \\text{Na}^+ + \\text{Cl}^-$$\nTrong khi đó, sucrose là chất không điện li (không phân li ra ion). Kết quả đo nhiệt độ đông đặc được ghi ở Bảng 1:\n\n| Thử nghiệm | Chất tan (trong $100\\text{ g H}_2\\text{O}$) | Số mol chất tan (mol) | Nhiệt độ đông đặc ($^\\circ\\text{C}$) |\n| --- | --- | --- | --- |\n| 1 | $\\text{NaCl}$ | 0,01 | $-0,3$ |\n| 2 | $\\text{NaCl}$ | 0,05 | $-1,7$ |\n| 3 | $\\text{NaCl}$ | 0,10 | $-3,4$ |\n| 4 | $\\text{NaCl}$ | 0,20 | $-6,9$ |\n| 5 | Sucrose | 0,01 | $-0,2$ |\n| 6 | Sucrose | 0,05 | $-1,0$ |\n| 7 | Sucrose | 0,10 | $-2,1$ |\n| 8 | Sucrose | 0,20 | $-4,6$ |\n\n**Thí nghiệm 2:** Tiến hành đo nhiệt độ sôi của dung dịch khi hòa tan các lượng $\\text{NaCl}$ khác nhau vào $100\\text{ g H}_2\\text{O}$. Kết quả được ghi ở Bảng 2:\n\n| Thử nghiệm | Lượng $\\text{NaCl}$ thêm vào (mol) | Nhiệt độ sôi ($^\\circ\\text{C}$) |\n| --- | --- | --- |\n| 9 | 0,01 | 100,1 |\n| 10 | 0,05 | 100,5 |\n| 11 | 0,10 | 101,0 |\n| 12 | 0,20 | 102,0 |\n\nĐộ hạ nhiệt độ đông đặc $\\Delta T_\\text{đ}$ và độ tăng nhiệt độ sôi $\\Delta T_s$ tỉ lệ thuận với tổng nồng độ molan của tất cả các hạt (phân tử hoặc ion) chất tan trong dung dịch.",
+    "keyDataPoints": [
+      "100 g H2O = 0.1 kg dung môi",
+      "NaCl phân li ra 2 ion, MgCl2 và CaCl2 phân li ra 3 ion",
+      "M(NaCl)=58.5, M(CaCl2)=111, M(sucrose)=342",
+      "Nhiệt độ sôi tăng xấp xỉ 1.0 độ C trên mỗi 0.1 mol NaCl trong 100 g nước"
+    ]
+  },
+  {
+    "id": "chem-kjeldahl",
+    "subject": "Hóa học",
+    "title": "Phương pháp Kjeldahl định lượng nguyên tố Nitrogen trong thực phẩm",
+    "summary": "Quy trình 3 giai đoạn phân tích hàm lượng đạm (protein) trong mẫu thực phẩm và sữa bằng phương pháp Kjeldahl, cùng phân tích gian lận melamine.",
+    "content": "Trong công nghệ thực phẩm và dược phẩm, phương pháp **Kjeldahl** là tiêu chuẩn quốc tế để định lượng tổng nguyên tố nitrogen ($\\text{N}$), từ đó ước tính hàm lượng protein. Quy trình gồm 3 giai đoạn:\n\n- **Giai đoạn I (Phân hủy mẫu):** Cân chính xác $m_1\\text{ (g)}$ mẫu cần phân tích, cho vào ống nghiệm chứa chất xúc tác và dung dịch $\\text{H}_2\\text{SO}_4$ 98% đặc rồi đun nóng. Toàn bộ nitrogen hữu cơ trong mẫu được chuyển hóa thành ammonium sulfate $(\\text{NH}_4)_2\\text{SO}_4$.\n- **Giai đoạn II (Chưng cất và hấp thụ):** Cho hỗn hợp tác dụng với dung dịch $\\text{NaOH}$ dư thu được khí $X$ chứa nitrogen (tan tốt trong nước nhưng dễ bay hơi). Chưng cất bằng hơi nước toàn bộ khí $X$ rồi dẫn vào bình chứa $V_1\\text{ mL}$ dung dịch $\\text{HCl}\\ 0,1\\text{ M}$ dư:\n$$(\\text{NH}_4)_2\\text{SO}_4 + 2\\text{NaOH} \\rightarrow 2\\text{NH}_3\\uparrow + 2\\text{H}_2\\text{O} + \\text{Na}_2\\text{SO}_4$$\n$$\\text{NH}_3 + \\text{HCl} \\rightarrow \\text{NH}_4\\text{Cl}$$\n- **Giai đoạn III (Chuẩn độ):** Chuẩn độ lượng $\\text{HCl}$ dư bằng dung dịch chuẩn $\\text{NaOH}\\ 0,1\\text{ M}$ đến điểm tương đương, thấy tiêu tốn $V_2\\text{ mL}$ dung dịch $\\text{NaOH}$.\n\nHạn chế nổi tiếng của phương pháp này là không phân biệt được nitrogen có trong protein thật và nitrogen từ hóa chất phi thực phẩm. Năm 2008, một số đơn vị đã trộn **melamine** ($\\text{C}_3\\text{H}_6\\text{N}_6$, $M = 126\\text{ g/mol}$) vào sữa để gian lận chỉ số độ đạm. Biết trong protein sữa, nguyên tố nitrogen chiếm khoảng $19,81\\%$ khối lượng (hoặc theo hệ số quy đổi thông dụng $6,25$ đối với protein chung).",
+    "keyDataPoints": [
+      "n(HCl phản ứng với NH3) = 0.1 * (V1 - V2) * 10^-3 mol",
+      "%N = 14 * 10^-4 * (V1 - V2) / m1 * 100% = 0.14 * (V1 - V2) / m1",
+      "Melamine C3H6N6: M = 126, %N = 84/126 = 66.67%",
+      "Hệ số quy đổi: 1 g N tương đương 1/0.1981 = 5.048 g protein sữa"
+    ]
+  },
+  {
+    "id": "chem-alkalinity-ph",
+    "subject": "Hóa học",
+    "title": "Ảnh hưởng của độ kiềm đến độ ổn định của pH nước ngầm",
+    "summary": "So sánh chỉ tiêu chất lượng hai mẫu nước ngầm và thí nghiệm chuẩn độ acid minh họa khả năng đệm pH của độ kiềm.",
+    "content": "Các kỹ sư môi trường tiến hành nghiên cứu chất lượng nước ngầm tại hai vị trí dự kiến khoan giếng. Các mẫu nước có cùng thể tích $100\\text{ mL}$, được giữ ở nhiệt độ không đổi $72^\\circ\\text{F}$ ($\\approx 22,2^\\circ\\text{C}$). Kết quả phân tích và ngưỡng giới hạn cho phép được trình bày trong Bảng 1:\n\n| Chỉ tiêu | Ngưỡng cho phép | Mẫu 1 | Mẫu 2 |\n| --- | --- | --- | --- |\n| Hàm lượng nitrate ($\\text{NO}_3^-$) | $< 10\\text{ mg/L}$ | $8\\text{ mg/L}$ | $7\\text{ mg/L}$ |\n| Hàm lượng chì (lead) | $< 0,015\\text{ mg/L}$ | $0,010\\text{ mg/L}$ | $0,008\\text{ mg/L}$ |\n| Hàm lượng sắt (iron) | $< 0,30\\text{ mg/L}$ | $0,45\\text{ mg/L}$ | $0,38\\text{ mg/L}$ |\n| Độ pH | $6,5 - 8,5$ | $6,0$ | $7,5$ |\n| Độ cứng (tính theo $\\text{CaCO}_3$) | $80 - 100\\text{ mg/L}$ | $40\\text{ mg/L}$ | $200\\text{ mg/L}$ |\n| Độ kiềm | $200 - 500\\text{ mg/L}$ | $120\\text{ mg/L}$ | $350\\text{ mg/L}$ |\n| Tổng chất rắn hòa tan (TDS) | $< 1500\\text{ mg/L}$ | $1050\\text{ mg/L}$ | $900\\text{ mg/L}$ |\n\nNước có $\\text{pH} < 6,5$ có tính acid nhẹ và dễ ăn mòn đường ống kim loại, làm tăng nguy cơ hòa tan ion kim loại nặng. **Độ kiềm** là thước đo khả năng đệm pH (chống lại sự giảm pH khi có acid xâm nhập), chủ yếu do các ion carbonate ($\\text{CO}_3^{2-}$), bicarbonate ($\\text{HCO}_3^-$) và hydroxide ($\\text{OH}^-$) quyết định.\n\nTrong thí nghiệm minh họa khả năng đệm, người ta nhỏ từ từ từng $0,5\\text{ mL}$ dung dịch acid loãng vào hai mẫu nước $100\\text{ mL}$ có $\\text{pH}$ ban đầu đều bằng $6,5$ nhưng độ kiềm khác nhau:\n\n| Thể tích acid thêm vào (mL) | 0,0 | 0,5 | 1,0 | 1,5 | 2,0 | 2,5 | 3,0 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| pH Mẫu A (Độ kiềm $200\\text{ mg/L}$) | 6,5 | 6,5 | 6,4 | 6,3 | 5,8 | 4,9 | 4,4 |\n| pH Mẫu B (Độ kiềm $0\\text{ mg/L}$) | 6,5 | 5,4 | 4,7 | 4,5 | 4,4 | 4,4 | 4,4 |",
+    "keyDataPoints": [
+      "Cả 2 mẫu đều đạt chuẩn nitrate, lead, TDS",
+      "Cả 2 mẫu đều vượt ngưỡng sắt (<0.30 mg/L)",
+      "Mẫu 1 có pH thấp (6.0), mềm (40 mg/L), độ kiềm thấp (120 mg/L)",
+      "Mẫu 2 có pH đạt chuẩn (7.5), độ kiềm đạt chuẩn (350 mg/L) nhưng cứng (200 mg/L)",
+      "Khi thêm 1.0 mL acid, Mẫu A giảm 0.1 pH còn Mẫu B giảm 1.8 pH"
+    ]
+  },
+  {
+    "id": "chem-galvanic-electrolysis",
+    "subject": "Hóa học",
+    "title": "Pin điện hóa và quá trình điện phân tinh luyện đồng",
+    "summary": "Liên hệ thế điện cực chuẩn của các cặp oxi hóa – khử (Lớp 12) với suất điện động pin điện hóa và định luật Faraday trong quá trình điện phân dung dịch CuSO4 công nghiệp.",
+    "content": "Trong pin điện hóa (như pin Daniell $\\text{Zn–Cu}$), phản ứng oxi hóa – khử tự xảy ra sinh ra dòng điện một chiều. Với cặp điện cực chuẩn ở $25^\\circ\\text{C}$ và nồng độ ion $1\\text{ M}$, suất điện động chuẩn của pin bằng hiệu thế điện cực chuẩn giữa cực dương (cathode, nơi xảy ra sự khử) và cực âm (anode, nơi xảy ra sự oxi hóa):\n$$E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$$\n\nBảng 1 liệt kê thế điện cực chuẩn của một số cặp oxi hóa – khử phổ biến:\n\n| Cặp oxi hóa – khử | $\\text{Zn}^{2+}/\\text{Zn}$ | $\\text{Fe}^{2+}/\\text{Fe}$ | $\\text{Cu}^{2+}/\\text{Cu}$ | $\\text{Ag}^{+}/\\text{Ag}$ |\n| --- | --- | --- | --- | --- |\n| $E^\\circ$ (V) | $-0,76$ | $-0,44$ | $+0,34$ | $+0,80$ |\n\nNgược lại, **điện phân** sử dụng nguồn điện một chiều bên ngoài để ép phản ứng không tự xảy ra, ứng dụng rộng rãi trong tinh luyện đồng nguyên chất từ dung dịch $\\text{CuSO}_4$ với anode bằng đồng thô và cathode bằng đồng tinh khiết. Khối lượng đồng lý thuyết bám trên cathode tính theo **định luật Faraday** (với $A_{\\text{Cu}} = 64\\text{ g/mol}$, số electron trao đổi $n = 2$, hằng số Faraday $F = 96\\,500\\text{ C/mol}$):\n$$m_{\\text{lt}} = \\frac{A \\cdot I \\cdot t}{n \\cdot F}$$\n\nBảng 2 ghi nhận kết quả 3 mẻ điện phân dung dịch $\\text{CuSO}_4$ ở quy mô phòng thí nghiệm:\n\n| Mẻ thử | Cường độ dòng $I$ (A) | Thời gian $t$ (s) | Điện lượng $Q = It$ (C) | $m_{\\text{Cu}}$ lý thuyết (g) | $m_{\\text{Cu}}$ thực thu (g) | Hiệu suất dòng (%) |\n| --- | --- | --- | --- | --- | --- | --- |\n| 1 | 5 | 1930 | 9650 | 3,20 | 3,04 | 95 |\n| 2 | 10 | 1930 | 19300 | 6,40 | 5,89 | 92 |\n| 3 | 10 | 3860 | 38600 | 12,80 | 11,52 | 90 |\n\nKhi tăng mật độ dòng điện quá cao (như Mẻ 3), phản ứng phụ khử ion $\\text{H}^+$ tạo khí $\\text{H}_2$ trên cathode có thể xảy ra đồng thời, làm hiệu suất dòng giảm dần.",
+    "keyDataPoints": [
+      "E0(pin Zn-Cu) = 0.34 - (-0.76) = 1.10 V; E0(pin Fe-Cu) = 0.78 V; E0(pin Cu-Ag) = 0.46 V",
+      "F = 96500 C/mol, M(Cu) = 64 g/mol, n = 2",
+      "Mẻ 1: Q = 9650 C -> n_e = 0.10 mol -> n_Cu = 0.05 mol -> m_lt = 3.20 g",
+      "Mẻ 2: m_lt = 6.40 g, thực thu = 5.89 g (92%)",
+      "Mẻ 3: m_lt = 12.80 g, thực thu = 11.52 g (90%)"
+    ]
+  },
+  {
+    "id": "bio-enzyme-kinetics",
+    "subject": "Sinh học",
+    "title": "Enzyme và cơ chế xúc tác đặc hiệu trong tế bào",
+    "summary": "Cấu trúc trung tâm hoạt động, mô hình khớp cảm ứng (induced fit), tính đặc hiệu cơ chất và bảng thực nghiệm ảnh hưởng của nhiệt độ, pH đến tốc độ phản ứng enzyme.",
+    "content": "Enzyme là chất xúc tác sinh học có bản chất chủ yếu là **protein**, giúp tăng tốc độ phản ứng sinh hóa trong tế bào mà không bị tiêu hao sau phản ứng. Chất phản ứng mà enzyme tác động đến gọi là **cơ chất**. Enzyme liên kết với cơ chất tại một vùng không gian đặc biệt gọi là **trung tâm hoạt động** để tạo thành phức hợp enzyme–cơ chất, sau đó chuyển hóa cơ chất thành sản phẩm và giải phóng enzyme tự do.\n\nPhản ứng do enzyme xúc tác có **tính đặc hiệu cao**: mỗi loại enzyme thường chỉ tác động lên một hoặc một nhóm cơ chất nhất định (ví dụ: enzyme *saccharase* chỉ thủy phân đường saccharose thành glucose và fructose, không tác động lên maltose dù hai chất là đồng phân của nhau). Theo mô hình **khớp cảm ứng** (induced fit), trung tâm hoạt động không cứng nhắc mà hơi biến đổi hình dạng tinh tế khi tiếp xúc với cơ chất để ôm khít lấy cơ chất.\n\nMột nhóm học sinh khảo sát hoạt tính của 2 loại enzyme tiêu hóa là **pepsin** (trong dạ dày) và **amylase** (trong nước bọt) ở các mức nhiệt độ và pH khác nhau, thu được số liệu tốc độ phản ứng tương đối (% so với tối đa):\n\n| pH | Pepsin (% tối đa) | Amylase (% tối đa) |\n| --- | --- | --- |\n| 1,5 | 95 | 0 |\n| 2,0 | 100 | 0 |\n| 4,0 | 30 | 15 |\n| 7,0 | 0 | 100 |\n| 8,5 | 0 | 45 |\n\nỞ nhiệt độ cao trên $60^\\circ\\text{C}$, cấu trúc không gian ba chiều của hầu hết protein enzyme người bị phá vỡ (biến tính không thuận nghịch) làm mất vĩnh viễn hoạt tính xúc tác; ngược lại ở $0^\\circ\\text{C}$, enzyme chỉ tạm thời bị bất hoạt và có thể hoạt động trở lại khi tăng dần nhiệt độ.",
+    "keyDataPoints": [
+      "Pepsin tối ưu ở pH = 2.0",
+      "Amylase tối ưu ở pH = 7.0",
+      "Nhiệt độ > 60 độ C gây biến tính không thuận nghịch",
+      "Saccharase chỉ thủy phân saccharose, không thủy phân maltose",
+      "Cơ chế: E + S <-> ES -> E + P"
+    ]
+  },
+  {
+    "id": "bio-photosynthesis-c3-c4",
+    "subject": "Sinh học",
+    "title": "Quang hợp ở thực vật C3, C4 và CAM trước biến đổi khí hậu",
+    "summary": "Đối chiếu cường độ quang hợp theo nhiệt độ, điểm bù CO2, điểm bão hòa ánh sáng và hiệu suất sử dụng nước giữa lúa gạo (C3), ngô (C4) và dứa (CAM) (Sinh học 11).",
+    "content": "Trong thế giới thực vật, quá trình cố định $\\text{CO}_2$ ở pha tối quang hợp được chia thành 3 nhóm thích nghi sinh thái chính: **C3** (lúa gạo, đậu tương, lúa mì), **C4** (ngô, mía, cao lương) và **CAM** (dứa, xương rồng, thuốc bỏng). Thực vật C3 cố định $\\text{CO}_2$ trực tiếp nhờ enzyme Rubisco nên dễ xảy ra **hô hấp sáng** gây lãng phí năng lượng khi nhiệt độ cao và nồng độ $\\text{CO}_2$ thấp. Ngược lại, thực vật C4 tách biệt **về mặt không gian** (tế bào mô giậu và tế bào bao bó mạch), còn thực vật CAM tách biệt **về mặt thời gian** (mở khí khổng cố định $\\text{CO}_2$ ban đêm, thực hiện chu trình Calvin ban ngày) nhờ enzyme PEP carboxylase có ái lực rất cao với $\\text{CO}_2$.\n\nBảng số liệu sinh lý so sánh 3 đại diện cây trồng dưới điều kiện phòng thí nghiệm chuẩn:\n\n| Chỉ tiêu sinh lý | Lúa gạo (C3) | Ngô (C4) | Dứa (CAM) |\n| --- | --- | --- | --- |\n| Nhiệt độ tối ưu ($^\\circ\\text{C}$) | $20 - 25$ | $30 - 38$ | $30 - 35$ |\n| Điểm bù $\\text{CO}_2$ (ppm) | $40 - 60$ | $0 - 10$ | $0 - 5$ |\n| Điểm bão hòa ánh sáng (klux) | $30$ | $> 80$ | $35$ |\n| Cường độ quang hợp cực đại ($\\mu\\text{mol CO}_2/\\text{m}^2\\cdot\\text{s}$) | $22$ | $45$ | $6$ |\n| Lượng nước cần tạo $1\\text{ g}$ chất khô (g $\\text{H}_2\\text{O}$) | $500 - 650$ | $250 - 300$ | $50 - 100$ |\n\nTrong bối cảnh Trái Đất nóng lên và hạn hán gia tăng, thực vật C4 có lợi thế rõ rệt về năng suất nhờ không bị hô hấp sáng và tiết kiệm gần gấp đôi lượng nước so với C3; còn thực vật CAM tuy sinh trưởng chậm nhưng là chuyên gia sinh tồn ở vùng khô hạn khắc nghiệt.",
+    "keyDataPoints": [
+      "C3 tối ưu 20-25 độ C, điểm bù CO2 40-60 ppm, tiêu tốn 500-650 g H2O / g chất khô",
+      "C4 tối ưu 30-38 độ C, điểm bù CO2 0-10 ppm, cường độ quang hợp cực đại 45 (gấp ~2 lần C3)",
+      "CAM tiết kiệm nước nhất: chỉ cần 50-100 g H2O / g chất khô nhờ mở khí khổng ban đêm",
+      "Enzyme PEP carboxylase (C4, CAM) không có hoạt tính oxygenase nên tránh hô hấp sáng"
+    ]
+  },
+  {
+    "id": "bio-cardiovascular-exercise",
+    "subject": "Sinh học",
+    "title": "Tuần hoàn máu, cung lượng tim và thích nghi ở vận động viên",
+    "summary": "Phân tích chỉ số nhịp tim (HR), thể tích tâm thu (SV), cung lượng tim (CO = HR × SV) và phân phối lưu lượng máu giữa người ít vận động và vận động viên sức bền (Sinh học 11).",
+    "content": "Hệ tuần hoàn kép ở người đảm bảo bơm máu liên tục cung cấp $\\text{O}_2$, chất dinh dưỡng và đào thải $\\text{CO}_2$ qua vòng tuần hoàn phổi và vòng tuần hoàn hệ thống. Hiệu suất bơm máu của tâm thất trái trong 1 phút gọi là **cung lượng tim** ($CO$), được tính theo công thức:\n$$CO = HR \\times SV$$\nTrong đó $HR$ (heart rate) là nhịp tim (lần/phút) và $SV$ (stroke volume) là thể tích tâm thu – lượng máu bơm ra khỏi tâm thất trong mỗi nhát bóp (mL/lần). Nhờ rèn luyện thể lực thường xuyên, thành cơ tim của vận động viên dày và đàn hồi hơn (phì đại sinh lý), làm tăng thể tích tâm thu $SV$ ngay cả khi nghỉ ngơi.\n\nBảng dưới đây ghi nhận các thông số huyết động học trung bình của một người trưởng thành ít vận động và một vận động viên chạy đường dài (cùng độ tuổi 20, nặng 65 kg):\n\n| Nhóm đối tượng | Trạng thái | Nhịp tim $HR$ (lần/phút) | Thể tích tâm thu $SV$ (mL) | Cung lượng tim $CO$ (L/phút) | Tỉ lệ máu đến cơ vân (%) |\n| --- | --- | --- | --- | --- | --- |\n| Người ít vận động | Nghỉ ngơi | 72 | 70 | 5,04 | 20 |\n| Người ít vận động | Gắng sức tối đa | 190 | 105 | 19,95 | 80 |\n| Vận động viên sức bền | Nghỉ ngơi | 50 | 100 | 5,00 | 20 |\n| Vận động viên sức bền | Gắng sức tối đa | 185 | 160 | 29,60 | 85 |\n\nTrong khi gắng sức, nhờ cơ chế co mạch nội tạng (hệ tiêu hóa, thận) và giãn mạch tại cơ vân, cơ thể ưu tiên chuyển phần lớn lưu lượng máu tới các nhóm cơ đang hoạt động; trong khi lưu lượng máu tuyệt đối lên não vẫn được giữ ổn định quanh mức $0,75\\text{ L/phút}$ để bảo vệ hệ thần kinh trung ương.",
+    "keyDataPoints": [
+      "CO = HR * SV (đổi mL sang L bằng cách chia 1000)",
+      "Khi nghỉ, CO hai người xấp xỉ nhau (~5.0 L/phút) nhưng VĐV có HR thấp (50) và SV cao (100 mL)",
+      "Khi gắng sức tối đa: CO của VĐV đạt 29.60 L/phút, cao hơn 48.4% so với người ít vận động (19.95 L/phút)",
+      "Lưu lượng máu đến cơ vân lúc gắng sức: VĐV = 29.60 * 0.85 = 25.16 L/phút; Người thường = 19.95 * 0.80 = 15.96 L/phút"
+    ]
+  },
+  {
+    "id": "bio-mycorrhiza",
+    "subject": "Sinh học",
+    "title": "Mối quan hệ cộng sinh Mycorrhiza giữa nấm và thực vật",
+    "summary": "Thí nghiệm đối chứng trên 4 loài thực vật rễ chùm và rễ cọc được trồng ở đất đã loại bỏ nấm và đất giữ nguyên nấm trong 6 tuần.",
+    "content": "Trong tự nhiên, nhiều loài nấm đất và thực vật hình thành mối quan hệ cộng sinh (cùng có lợi) gọi là **nấm rễ (mycorrhiza)**. Sợi nấm bám quanh hoặc xuyên vào tế bào rễ cây, giúp tăng mạnh diện tích bề mặt hấp thụ nước và các ion khoáng khó tan (như phosphate $\\text{PO}_4^{3-}$); đổi lại, nấm nhận đường và chất hữu cơ tổng hợp từ quá trình quang hợp của cây.\n\nCác nhà sinh thái học thực hiện thí nghiệm trên 4 loài cây (mỗi loài 30 cây, chia đều thành 2 nhóm, mỗi nhóm 15 cây) trồng trong nhà kính với cùng chế độ tưới nước và ánh sáng, chỉ khác nhau về mẫu đất:\n- **Nhóm 1:** Đất đã khử trùng loại bỏ hoàn toàn nấm.\n- **Nhóm 2:** Đất tự nhiên có chứa nấm cộng sinh.\n\nChiều cao tăng thêm trung bình (tính bằng cm) được đo ở tuần 2, tuần 4 và tuần 6:\n\n| Loài | Cấu trúc rễ | Nhóm cây | Nhóm 1 – Tuần 2 | Nhóm 1 – Tuần 4 | Nhóm 1 – Tuần 6 | Nhóm 2 – Tuần 2 | Nhóm 2 – Tuần 4 | Nhóm 2 – Tuần 6 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| (1) | Rễ chùm | Cây cỏ | 3,0 | 7,1 | 9,4 | 6,6 | 9,7 | 13,0 |\n| (2) | Rễ cọc | Cây lá kim | 1,3 | 3,8 | 6,4 | 7,4 | 10,4 | 15,0 |\n| (3) | Rễ cọc | Cây lá rộng | 1,5 | 4,3 | 5,1 | 4,8 | 8,4 | 13,7 |\n| (4) | Rễ chùm | Cây lá rộng | 2,3 | 6,6 | 8,9 | 4,3 | 8,6 | 12,4 |\n\nHệ số phụ thuộc nấm rễ ($D$) của mỗi loài ở tuần 6 có thể được đánh giá qua phần trăm tăng trưởng tăng thêm so với nhóm đối chứng không có nấm: $D = \\frac{H_2 - H_1}{H_1} \\times 100\\%$.",
+    "keyDataPoints": [
+      "Loài (1) rễ chùm cây cỏ: 9.4 -> 13.0 cm (tăng 38.3%)",
+      "Loài (2) rễ cọc cây lá kim: 6.4 -> 15.0 cm (tăng 134.4%)",
+      "Loài (3) rễ cọc cây lá rộng: 5.1 -> 13.7 cm (tăng 168.6%)",
+      "Loài (4) rễ chùm cây lá rộng: 8.9 -> 12.4 cm (tăng 39.3%)",
+      "Không có nấm: Loài (1) tăng trưởng tốt nhất; Có nấm: Loài (2) tăng trưởng tốt nhất"
+    ]
+  },
+  {
+    "id": "bio-molecular-genetics-pcr",
+    "subject": "Sinh học",
+    "title": "Khuếch đại gen bằng PCR và phân tích đột biến điểm DNA",
+    "summary": "Nguyên lí nhân bản theo cấp số nhân trong kỹ thuật PCR và đánh giá hậu quả của 3 dạng đột biến thay thế cặp nucleotide (im lặng, sai nghĩa, vô nghĩa) lên chuỗi polypeptide (Sinh học 12).",
+    "content": "Trong di truyền phân tử (Lớp 12), kỹ thuật **phản ứng chuỗi trùng hợp (PCR)** cho phép nhân bản nhanh một đoạn DNA đặc hiệu trong ống nghiệm nhờ enzyme *Taq polymerase* chịu nhiệt. Sau $n$ chu kì nhiệt (biến tính $\\rightarrow$ bắt cặp mồi $\\rightarrow$ kéo dài), từ $N_0$ phân tử DNA mạch kép ban đầu sẽ tạo ra theo lý thuyết $N_n = N_0 \\cdot 2^n$ bản sao DNA (với điều kiện hiệu suất lý tưởng $100\\%$). Bên cạnh đó, **nhiệt độ nóng chảy** ($T_m$) của đoạn DNA ngắn tăng tỉ lệ theo phần trăm cặp $\\text{G–C}$ do mỗi cặp $\\text{G–C}$ có 3 liên kết hydrogen, bền vững hơn cặp $\\text{A–T}$ (2 liên kết hydrogen).\n\nKhi giải trình tự đoạn mạch mã gốc (chiều $3' \\rightarrow 5'$) của một gen mã hóa chuỗi polypeptide ngắn ở mẫu đối chứng (bình thường), các nhà nghiên cứu thu được trình tự: **`3'-TAC-GGA-TTC-CTT-ACT-5'`**. Phiên mã sang mRNA ($5' \\rightarrow 3'$) thu được **`5'-AUG-CCU-AAG-GAA-UGA-3'`**, tương ứng chuỗi amino acid: **Met – Pro – Lys – Glu – (Kết thúc)**.\n\nBảng sau đối chiếu 3 mẫu đột biến điểm thay thế một cặp nucleotide tại các vị trí khác nhau trên mạch mã gốc:\n\n| Mẫu gen | Vị trí đột biến trên mạch gốc | Trình tự mạch gốc ($3' \\rightarrow 5'$) | Codon mRNA bị đổi | Hậu quả dịch mã | Loại đột biến |\n| --- | --- | --- | --- | --- | --- |\n| Bình thường | — | `TAC-GGA-TTC-CTT-ACT` | — | Met–Pro–Lys–Glu–(Stop) | Không đột biến |\n| Đột biến 1 | Vị trí 6: `A → G` | `TAC-GGG-TTC-CTT-ACT` | `CCU → CCC` | Met–Pro–Lys–Glu–(Stop) | Đột biến im lặng |\n| Đột biến 2 | Vị trí 11: `T → A` | `TAC-GGA-TTC-CAT-ACT` | `GAA → GUA` | Met–Pro–Lys–Val–(Stop) | Đột biến sai nghĩa |\n| Đột biến 3 | Vị trí 7: `T → A` | `TAC-GGA-ATC-CTT-ACT` | `AAG → UAG` | Met–Pro–(Stop) | Đột biến vô nghĩa |\n\n*Biết mã di truyền tham chiếu: `AUG` (Met); `CCU`, `CCC` (Pro); `AAG` (Lys); `GAA` (Glu); `GUA` (Val); `UAG`, `UGA` (mã kết thúc).*",
+    "keyDataPoints": [
+      "PCR: N_n = N_0 * 2^n (từ 1 phân tử sau 10 chu kì được 1024 bản sao, sau 20 chu kì được 1,048,576 bản sao)",
+      "Đoạn mạch kép 15 cặp nu bình thường có 6 cặp G-C và 9 cặp A-T -> số liên kết H = 2*9 + 3*6 = 36",
+      "Đột biến 1 (A->G): tăng 1 liên kết H (lên 37), không đổi amino acid nhờ tính thoái hóa của mã di truyền",
+      "Đột biến 2 (T->A): Glu -> Val, giữ nguyên chiều dài chuỗi nhưng có thể làm sai lệch cấu trúc protein",
+      "Đột biến 3 (T->A): tạo codon kết thúc sớm UAG -> mất 2 amino acid cuối"
+    ]
+  }
+]
